@@ -1,0 +1,30 @@
+.navbar {
+    display: flex; justify-content: center;background-color: blueviolet;
+}
+.navbar ul {
+    display: flex; gap: 30px; color: snow;
+}
+.navbar ul li a {
+    color: snow;
+}
+.main-section {
+    display: flex;
+    justify-content: center; flex-direction: column;
+}
+.section-profile {
+    display: flex; justify-content: center; flex:1; flex-direction: column;
+    align-items: center;
+}
+
+.section-profile img {
+    height: 300px;
+    width: 300px;
+    object-fit: cover;
+}
+.title-slider {
+    display: flex; justify-content: center; flex-direction: column; align-items: center;
+}
+.slider {
+    display: flex; justify-content: center; align-items: center;
+}
+.rodape
